@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Educator Expense Deduction Calculator 2026 (Schedule 1 + Schedule A) | Educator Deduction Splitter</title>
+  <meta name="description" content="Enter 2026 classroom receipts and mileage. Get the Schedule 1 line 11 amount (up to $350), the Schedule A line 17k remainder, exclusions with reasons, and a CSV.">
+  <link rel="canonical" href="https://spartan3055.github.io/educator-deduction-2026/calculator/">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#1f3a5f">
+  <meta property="og:title" content="Educator Expense Deduction Calculator 2026 (Schedule 1 + Schedule A) | Educator Deduction Splitter">
+  <meta property="og:description" content="Enter 2026 classroom receipts and mileage. Get the Schedule 1 line 11 amount (up to $350), the Schedule A line 17k remainder, exclusions with reasons, and a CSV.">
+  <meta property="og:url" content="https://spartan3055.github.io/educator-deduction-2026/calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Educator Deduction Splitter">
+  <script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://spartan3055.github.io/educator-deduction-2026/#org",
+  "name": "Educator Deduction Splitter",
+  "url": "https://spartan3055.github.io/educator-deduction-2026/",
+  "description": "Free educational worksheet for sorting 2026 educator expenses between Schedule 1 and Schedule A."
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://spartan3055.github.io/educator-deduction-2026/#website",
+  "name": "Educator Deduction Splitter",
+  "url": "https://spartan3055.github.io/educator-deduction-2026/",
+  "publisher": {
+   "@id": "https://spartan3055.github.io/educator-deduction-2026/#org"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2026 Educator Deduction Splitter",
+  "url": "https://spartan3055.github.io/educator-deduction-2026/calculator/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any (web browser)",
+  "offers": {
+   "@type": "Offer",
+   "price": "0",
+   "priceCurrency": "USD"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Home",
+    "item": "https://spartan3055.github.io/educator-deduction-2026/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Calculator",
+    "item": "https://spartan3055.github.io/educator-deduction-2026/calculator/"
+   }
+  ]
+ }
+]
+</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="wordmark" href="../">
+      <span class="mark" aria-hidden="true">ED</span>
+      <span><strong>EDUCATOR DEDUCTION SPLITTER</strong><span class="tag">2026 receipts: Schedule 1, Schedule A, or neither</span></span>
+    </a>
+    <nav class="primary" aria-label="Primary">
+      <a href="../">Home</a>
+      <a href="../calculator/" aria-current="page">Calculator</a>
+      <a href="../guides/">Guides</a>
+      <a href="../tracker/">Tracker</a>
+      <a href="../sources/">Sources</a>
+    </nav>
+  </div>
+</header>
+  <main id="main">
+    
+<div class="wrap">
+  <p class="crumbs"><a href="../">Home</a> / Calculator</p>
+  <h1>2026 educator deduction splitter</h1>
+  <p class="lede">For one educator's 2026 out-of-pocket expenses. If you and your spouse are both educators, run it once for each of you. Nothing you type leaves this page.</p>
+  <p class="banner"><strong>Draft forms.</strong> The 2026 Schedule 1, Schedule A, Form 1040 instructions, and Pub. 529 were still IRS drafts on November 30, 2026. Line numbers (line 11, line 17k) come from the drafts. Check the final forms before you file.</p>
+  <div class="calc">
+    <form id="calc" autocomplete="off">
+      <fieldset><legend>You</legend>
+        <div class="field wide"><label for="who">Your name <span class="hint">Only printed on the audit log</span></label><input type="text" id="who"></div>
+        <div class="field wide"><label for="role">Your role in 2026</label><select id="role">
+          <option value="k12">K-12 teacher, instructor, counselor, principal, or aide</option>
+          <option value="early">Early childhood (preschool, pre-K, childcare) teacher, instructor, counselor, principal, or aide</option>
+          <option value="coach">Interscholastic coach or sports administrator (not also a teacher)</option>
+          <option value="none">None of these (college, homeschool, private tutoring)</option></select></div>
+        <p class="tiny">If you teach and also coach, choose your teaching role and mark team items as “Team or sports program supplies.”</p>
+        <label class="check"><input type="checkbox" id="hours900" checked> <span>I worked at least 900 hours in that role during a school year.</span></label>
+        <div id="facility-wrap" hidden><label class="check"><input type="checkbox" id="facility"> <span>My school or childcare facility serves more than 2 children under age 6 who don't live there, and it runs at public expense or is paid a fee, payment, or grant for its services (for-profit is fine).</span></label></div>
+        <div class="field wide"><label for="filing">Filing status</label><select id="filing">
+          <option value="single">Single</option><option value="mfj">Married filing jointly</option><option value="mfs">Married filing separately</option>
+          <option value="hoh">Head of household</option><option value="qss">Qualifying surviving spouse</option></select></div>
+        <div id="spouse-wrap" hidden><label class="check"><input type="checkbox" id="spouseEducator"> <span>My spouse is also an eligible educator.</span></label></div>
+      </fieldset>
+      <fieldset><legend>Receipts (2026, out of pocket)</legend>
+        <div class="tablewrap"><table class="rows"><thead><tr><th>Date</th><th>What</th><th>Category</th><th>Amount</th><th></th><th></th></tr></thead><tbody id="receipts"></tbody></table></div>
+        <div class="actions no-print"><button class="btn small alt" type="button" id="add-receipt">+ Add receipt</button><button class="btn small ghost" type="button" id="example">Load example numbers</button></div>
+      </fieldset>
+      <fieldset><legend>Mileage (72.5¢ a mile)</legend>
+        <div class="tablewrap"><table class="rows"><thead><tr><th>Date</th><th>Trip</th><th>Purpose</th><th>Miles</th><th></th><th></th></tr></thead><tbody id="trips"></tbody></table></div>
+        <div class="actions no-print"><button class="btn small alt" type="button" id="add-trip">+ Add trip</button></div>
+      </fieldset>
+      <fieldset><legend>Other numbers (optional)</legend>
+        <div class="field"><label for="reductions">Reductions <span class="hint">Tax-free savings bond interest (Form 8815), or 529 / Coverdell earnings, used for these expenses</span></label><input type="number" inputmode="decimal" min="0" step="0.01" id="reductions" placeholder="0"></div>
+        <div class="field"><label for="otherItemized">Your other itemized deductions <span class="hint">State and local taxes, mortgage interest, gifts to charity, etc. (and a spouse's line 17k)</span></label><input type="number" inputmode="decimal" min="0" step="0.01" id="otherItemized" placeholder="0"></div>
+      </fieldset>
+      <div class="actions no-print"><button class="btn alt" type="submit">Update</button><button class="btn ghost" type="reset" id="clear">Clear all</button></div>
+    </form>
+    <div class="results" aria-live="polite">
+      <div class="totals"><dl>
+        <dt class="big">Schedule 1, line 11</dt><dd class="big" id="out-s1">$0</dd>
+        <dt class="big">Schedule A, line 17k</dt><dd class="big" id="out-a">$0</dd>
+        <dt>Total that can be deducted</dt><dd id="out-total">$0</dd>
+        <dt>Excluded</dt><dd id="out-ex">$0</dd>
+      </dl><p class="tiny" style="color:#dfe7f1;margin:.5em 0 0">Line 17k counts only if you itemize. Line numbers are from draft 2026 forms.</p></div>
+      <div class="panel"><h2>Notes and “ask a preparer” flags</h2><div id="flags"></div></div>
+      <div class="panel"><h2>Excluded or Schedule A only</h2><div id="excluded"></div></div>
+    </div>
+  </div>
+  <section class="panel audit-section" aria-label="Audit log"><h2>Audit log</h2>
+        <p class="tiny">Print it or save it as a PDF and keep it with your receipts. The CSV opens in Google Sheets or Excel.</p>
+        <div id="audit"></div>
+        <div class="actions no-print"><button class="btn" type="button" id="print">Print audit log</button><button class="btn ghost" type="button" id="csv">Download CSV</button></div>
+  </section>
+
+  <h2>How the numbers work</h2>
+  <ul>
+    <li><strong>Schedule 1 first.</strong> The draft 2026 Form 1040 instructions say to claim line 11 first and then figure any Schedule A amount. Line 11 takes Schedule-1-type expenses up to <strong>$350</strong> (Rev. Proc. 2025-32). On a joint return with two eligible educators the limit is $700, but no more than $350 each.</li>
+    <li><strong>Schedule A line 17k</strong> = all itemized-type expenses minus what went on line 11. The itemized layer has no dollar limit, allows nonathletic health and PE supplies, and covers materials used as part of instructional activity, not only in the classroom (P.L. 119-21, sec. 70110; draft Pub. 529).</li>
+    <li><strong>Coaches and sports administrators</strong> get only the itemized layer. <strong>Early childhood educators</strong> get both, if the facility meets the school test (P.L. 119-111).</li>
+    <li><strong>Mileage</strong> = miles × $0.725 (Notice 2026-10), counted only for trips to professional development courses. Commuting is excluded (Pub. 463). Supply runs and other trips are left out with a flag, because the notice says only “certain” travel.</li>
+    <li><strong>Reimbursed rows</strong> and the reductions box come off the totals (Pub. 529).</li>
+    <li><strong>Itemize check</strong> compares line 17k plus your other itemized deductions with the 2026 standard deduction: $16,100 single or married filing separately, $24,150 head of household, $32,200 married filing jointly or surviving spouse (Rev. Proc. 2025-32). It does not include the extra $1,650 or $2,050 for age 65 or older or blind.</li>
+  </ul>
+  
+<aside class="disclaimer" role="note">
+  <strong>Educational only. Not tax advice.</strong>
+  <p>Educator Deduction Splitter is an independent, free worksheet site. It is not affiliated with or endorsed by the IRS or any school, district, childcare program, athletic association, or union. Whether a particular expense qualifies depends on your facts. Check your numbers with a tax preparer or the IRS before you file.</p>
+  <p><a href="../disclaimer/">Full disclaimer</a> · <a href="../sources/">All sources</a></p>
+</aside>
+  <h2>Sources</h2><ul class="sources"><li><a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf" rel="noopener">Rev. Proc. 2025-32 (2026 inflation adjustments), IRS</a><span class="final">final</span></li><li><a href="https://www.irs.gov/pub/irs-dft/p529--dft.pdf" rel="noopener">Publication 529, Miscellaneous Deductions (Rev. December 2026), draft dated Oct 22, 2026, IRS</a><span class="draft">DRAFT</span></li><li><a href="https://www.irs.gov/pub/irs-dft/i1040gi--dft.pdf" rel="noopener">2026 Instructions for Form 1040 (draft dated Nov 24, 2026), IRS</a><span class="draft">DRAFT</span></li><li><a href="https://www.irs.gov/pub/irs-dft/f1040s1--dft.pdf" rel="noopener">2026 Schedule 1 (Form 1040), draft, IRS</a><span class="draft">DRAFT</span></li><li><a href="https://www.irs.gov/pub/irs-dft/f1040sa--dft.pdf" rel="noopener">2026 Schedule A (Form 1040), draft, IRS</a><span class="draft">DRAFT</span></li><li><a href="https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm" rel="noopener">Public Law 119-21, sec. 70110 (enacted July 4, 2025)</a><span class="final">enacted law</span></li><li><a href="https://www.congress.gov/119/plaws/publ111/PLAW-119publ111.htm" rel="noopener">Public Law 119-111 (H.R. 5334), Division B, Supporting Early-Childhood Educators' Deductions (approved Sept 18, 2026)</a><span class="final">enacted law</span></li><li><a href="https://www.irs.gov/pub/irs-drop/n-26-10.pdf" rel="noopener">Notice 2026-10, 2026 Standard Mileage Rates, IRS</a><span class="final">final</span></li><li><a href="https://www.irs.gov/pub/irs-pdf/p463.pdf" rel="noopener">Publication 463, Travel, Gift, and Car Expenses (for 2025 returns), IRS</a><span class="final">final</span></li></ul><p class="tiny">All sources retrieved November 30, 2026. Draft IRS forms and publications can change before they are final.</p>
+</div>
+  </main>
+  
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <h2>Educator Deduction Splitter</h2>
+      <p>A free worksheet that sorts an educator's 2026 receipts and mileage into the Schedule 1 educator deduction, the new itemized amount on Schedule A, or neither. Everything runs in your browser. Nothing you type is saved or sent anywhere.</p>
+      <p>Educational only. Not tax, legal, or financial advice. Not affiliated with the IRS.</p>
+      <p class="tiny">Sources last retrieved November 30, 2026. © 2026 Educator Deduction Splitter.</p>
+    </div>
+    <div>
+      <h2>Pages</h2>
+      <ul>
+        <li><a href="../calculator/">Deduction splitter calculator</a></li>
+        <li><a href="../guides/educator-expense-deduction-2026-schedule-1-schedule-a/">The 2026 split, explained</a></li><li><a href="../guides/can-coaches-deduct-expenses-2026/">Can coaches deduct expenses in 2026?</a></li><li><a href="../guides/preschool-daycare-teacher-educator-deduction-2026/">Preschool and daycare teachers (new for 2026)</a></li><li><a href="../guides/educator-mileage-deduction-2026/">Educator mileage: 72.5¢ a mile</a></li>
+        <li><a href="../tracker/">Tracker spreadsheet ($6)</a></li>
+        <li><a href="../sources/">Sources</a></li>
+        <li><a href="../about/">About</a></li>
+        <li><a href="../disclaimer/">Disclaimer</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+  <script src="../calc.js"></script>
+</body>
+</html>

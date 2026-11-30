@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://spartan3055.github.io/educator-deduction-2026/sitemap.xml
