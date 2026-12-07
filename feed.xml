@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Educator Deduction Splitter guides and tools</title>
+    <link>https://spartan3055.github.io/educator-deduction-2026/</link>
+    <description>Free 2026 educator expense splitter, calculator, and guides. Educational only, not tax advice.</description>
+    <language>en-us</language>
+    <atom:link href="https://spartan3055.github.io/educator-deduction-2026/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Educator Expense Deduction Calculator 2026 (Schedule 1 + Schedule A) | Educator Deduction Splitter</title>
+      <link>https://spartan3055.github.io/educator-deduction-2026/calculator/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/educator-deduction-2026/calculator/</guid>
+      <description>Enter 2026 classroom receipts and mileage. Get the Schedule 1 line 11 amount (up to $350), the Schedule A line 17k remainder, exclusions with reasons, and a CSV.</description>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 -0800</pubDate>
+      <enclosure url="https://spartan3055.github.io/educator-deduction-2026/img/pin-over-350-1000x1500.png" type="image/png" length="125460"/>
+      <media:content url="https://spartan3055.github.io/educator-deduction-2026/img/pin-over-350-1000x1500.png" medium="image" type="image/png"/>
+    </item>
+    <item>
+      <title>2026 Educator Expense Tracker &amp; Splitter (Google Sheets) | Educator Deduction Splitter</title>
+      <link>https://spartan3055.github.io/educator-deduction-2026/tracker/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/educator-deduction-2026/tracker/</guid>
+      <description>A Google Sheets receipt and mileage tracker for 2026 that sorts educator expenses into Schedule 1 (up to $350), Schedule A line 17k, or excluded.</description>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 -0800</pubDate>
+    </item>
+    <item>
+      <title>Educator Expense Deduction 2026: $350 on Schedule 1, the Rest on Schedule A</title>
+      <link>https://spartan3055.github.io/educator-deduction-2026/guides/educator-expense-deduction-2026-schedule-1-schedule-a/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/educator-deduction-2026/guides/educator-expense-deduction-2026-schedule-1-schedule-a/</guid>
+      <description>For 2026 the educator deduction has two layers: up to $350 on Schedule 1 and an uncapped itemized amount on Schedule A line 17k. How the split works.</description>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 -0800</pubDate>
+      <enclosure url="https://spartan3055.github.io/educator-deduction-2026/img/pin-over-350-1000x1500.png" type="image/png" length="125460"/>
+      <media:content url="https://spartan3055.github.io/educator-deduction-2026/img/pin-over-350-1000x1500.png" medium="image" type="image/png"/>
+    </item>
+    <item>
+      <title>Can Coaches Deduct Expenses in 2026? The Itemized-Only Educator Deduction</title>
+      <link>https://spartan3055.github.io/educator-deduction-2026/guides/can-coaches-deduct-expenses-2026/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/educator-deduction-2026/guides/can-coaches-deduct-expenses-2026/</guid>
+      <description>School coaches and sports administrators can deduct qualifying expenses for 2026, but only as an itemized deduction on Schedule A. What that means.</description>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 -0800</pubDate>
+      <enclosure url="https://spartan3055.github.io/educator-deduction-2026/img/pin-coaches-preschool-1000x1500.png" type="image/png" length="151655"/>
+      <media:content url="https://spartan3055.github.io/educator-deduction-2026/img/pin-coaches-preschool-1000x1500.png" medium="image" type="image/png"/>
+    </item>
+    <item>
+      <title>Preschool and Daycare Teachers Can Claim the Educator Deduction for 2026</title>
+      <link>https://spartan3055.github.io/educator-deduction-2026/guides/preschool-daycare-teacher-educator-deduction-2026/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/educator-deduction-2026/guides/preschool-daycare-teacher-educator-deduction-2026/</guid>
+      <description>A law signed September 18, 2026 added early childhood educators to the educator expense deduction, starting with 2026. Who qualifies and how.</description>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 -0800</pubDate>
+      <enclosure url="https://spartan3055.github.io/educator-deduction-2026/img/pin-coaches-preschool-1000x1500.png" type="image/png" length="151655"/>
+      <media:content url="https://spartan3055.github.io/educator-deduction-2026/img/pin-coaches-preschool-1000x1500.png" medium="image" type="image/png"/>
+    </item>
+    <item>
+      <title>Educator Mileage Deduction 2026: 72.5 Cents a Mile, and Which Trips Count</title>
+      <link>https://spartan3055.github.io/educator-deduction-2026/guides/educator-mileage-deduction-2026/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/educator-deduction-2026/guides/educator-mileage-deduction-2026/</guid>
+      <description>IRS Notice 2026-10 says eligible educators can deduct certain unreimbursed travel for 2026 at 72.5 cents a mile. What is clear and what to ask.</description>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 -0800</pubDate>
+      <enclosure url="https://spartan3055.github.io/educator-deduction-2026/img/pin-mileage-1000x1500.png" type="image/png" length="133870"/>
+      <media:content url="https://spartan3055.github.io/educator-deduction-2026/img/pin-mileage-1000x1500.png" medium="image" type="image/png"/>
+    </item>
+  </channel>
+</rss>
